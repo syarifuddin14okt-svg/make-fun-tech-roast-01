@@ -1,14 +1,16 @@
 // One-Line Tech Roast.
 //
 // Writes one original roast line to /output/entry.txt. The joke targets
-// AI meeting summarisers: the setup promises a meeting summary, the snap
-// lands on the speaker's whole career instead.
+// AI code tools: the setup promises a fix, the snap is that the model
+// invents more bugs than it repairs. The jab lands on the technology,
+// never on a person, and the "one bug / three more" parallel keeps the
+// laugh short and the final beat clean.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I asked the AI to summarise the meeting; it summarised my career instead — 'attended, said nothing, left early.'";
+  "My AI rewrote my code, fixed one bug, and invented three more.";
 
 function main(): void {
   const text = LINE.trim();
@@ -17,6 +19,9 @@ function main(): void {
   }
   if (!text.trim()) {
     throw new Error("line must not be only whitespace");
+  }
+  if (/[\r\n]/.test(text)) {
+    throw new Error("line must be a single line");
   }
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });

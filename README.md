@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/syarifuddin14okt-svg/make-fun-tech-roast-01/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 [![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/syarifuddin14okt-svg/make-fun-tech-roast-01/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
-One line roasting AI meeting summarisers: you ask for a meeting summary, and the model reviews your entire career instead.
+One line roasting AI code tools: you ask for a fix, and the model repairs one bug while inventing three more.
 
-> "I asked the AI to summarise the meeting; it summarised my career instead — 'attended, said nothing, left early.'"
+> "My AI rewrote my code, fixed one bug, and invented three more."
 
 ## Run it
 
@@ -14,7 +14,7 @@ One line roasting AI meeting summarisers: you ask for a meeting summary, and the
 node main.ts
 ```
 
-Writes the line (112 characters, one line) to `/output/entry.txt`.
+Writes the line (62 characters, one line) to `/output/entry.txt`.
 
 ---
 
